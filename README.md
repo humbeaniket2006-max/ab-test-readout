@@ -4,7 +4,7 @@ A repeatable readout for a two-arm marketing test. SQL (DuckDB) does the aggrega
 
 Built on the public Kaggle "Marketing A/B Testing" dataset: 588,101 users, ad campaign (treatment) vs public service announcement (control).
 
-**Readout:** [output/readout.md](output/readout.md) · **Dashboard:** Tableau Public link goes here
+**Readout:** [output/readout.md](output/readout.md)
 
 ## Result
 
